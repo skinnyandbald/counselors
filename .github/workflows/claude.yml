@@ -36,7 +36,7 @@ jobs:
       - name: Run Claude Code
         if: ${{ env.CLAUDE_CODE_OAUTH_TOKEN != '' }}
         id: claude
-        uses: anthropics/claude-code-action@d331729f3bc18428d4f810ed9b7a26d6176c803e # v1.0.87
+        uses: anthropics/claude-code-action@bbf0250c9672175517039bce8e01e0ec1dfc7b23 # v1.0.298
         with:
           claude_code_oauth_token: ${{ env.CLAUDE_CODE_OAUTH_TOKEN }}
           # Linear's GitHub app acts on PRs/issues it syncs; without this the action
